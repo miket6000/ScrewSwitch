@@ -575,6 +575,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 153.67 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "156a1a59-da73-4243-adf6-09bb1b97dff5")
 		)
@@ -634,6 +643,15 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
+			(at 190.5 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C2916331"
 			(at 190.5 81.28 0)
 			(effects
 				(font
@@ -709,6 +727,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C2916331"
+			(at 165.1 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3de96c22-0f4d-43eb-a94d-49aed0f00dfe")
 		)
@@ -776,6 +803,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 193.04 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e25bd7c3-3262-4028-8e95-6728c08c88c5")
 		)
@@ -833,6 +869,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 203.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" ""
 			(at 203.2 76.2 0)
 			(effects
 				(font
@@ -908,6 +953,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" ""
+			(at 162.56 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e1738ade-df3a-44de-bc35-a091783328f8")
 		)
@@ -967,6 +1021,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 181.61 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" ""
 			(at 181.61 83.82 0)
 			(effects
 				(font
